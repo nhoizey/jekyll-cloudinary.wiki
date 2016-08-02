@@ -1,0 +1,4 @@
+Link to Jekyll Cloudinary powered sites here. Enter the site with a link to the source of the blog, or it will be removed. This page is about learning from the source of others’ sites.
+
+*New entries go at the end, and sites without sources will be removed.*
+* [Nicolas Hoizey](https://nicolas-hoizey.com/) ([source](https://github.com/nhoizey/nicolas-hoizey.com)) - Personal site.
