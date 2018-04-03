@@ -3,3 +3,4 @@ Link to Jekyll Cloudinary powered sites here. Enter the site with a link to the 
 *New entries go at the end, and sites without sources will be removed.*
 * [Nicolas Hoizey](https://nicolas-hoizey.com/) ([source](https://github.com/nhoizey/nicolas-hoizey.com)) - Personal site.
 * [Bertrand Keller](https://bertrandkeller.info/) ([source](https://github.com/bertrandkeller/bertrandkeller.github.io)) - Personal site.
+* [Frank Taillandier](https://frank.taillandier.me) ([source](https://github.com/DirtyF/frank.taillandier.me)) - Personal site
